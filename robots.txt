@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bomnal-lab.github.io/sitemap.xml
+Sitemap: https://lab.bomnalworks.com/sitemap.xml
 
 #DaumWebMasterTool:6fba8c8f0d59a7e116067de7b8965f88026debc90cf0666d3333bf3d19daa12d:upewRfgI5y6IkdBZlCoHBQ==
